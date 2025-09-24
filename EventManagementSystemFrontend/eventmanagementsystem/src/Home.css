@@ -1,0 +1,102 @@
+.hero-section {
+    height: 100vh;
+    background-image: url("/public/images/img1.png"); /* Replace with your actual image */
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    position: relative;
+    padding: 0 20px;
+  }
+  
+  .rotate-word {
+    color: #ffd700;
+    font-weight: bold;
+    font-size: 80px; /* Added this line to increase font size */
+    animation: fadeIn 1s ease-in-out;
+  }
+  
+  @keyframes fadeIn {
+    0% { opacity: 0; transform: translateY(10px); }
+    100% { opacity: 1; transform: translateY(0); }
+  }
+
+
+  /* /Side bar/ */
+  .sidebar {
+  width: 250px;
+  padding: 20px;
+  background-color: #f8f9fa;
+  border-right: 1px solid #ddd;
+  height: 100vh;
+  position: fixed;
+}
+
+.sidebar h3 {
+  margin-bottom: 20px;
+  font-weight: bold;
+  color: #333;
+}
+
+
+.bg-gradient-primary {
+  background: linear-gradient(135deg, #6a11cb 0%, #2575fc 100%);
+}
+.bg-gradient-success {
+  background: linear-gradient(135deg, #11998e 0%, #38ef7d 100%);
+}
+.bg-gradient-warning {
+  background: linear-gradient(135deg, #f7971e 0%, #ffd200 100%);
+}
+.bg-gradient-danger {
+  background: linear-gradient(135deg, #e43a15 0%, #e65245 100%);
+}
+
+.event-card-hover {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.event-card-hover:hover {
+  transform: translateY(-10px) scale(1.02);
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.2);
+}
+
+.decor {
+  position: absolute;
+  border-radius: 50%;
+  opacity: 0.25;
+}
+.decor-one {
+  width: 50px;
+  height: 50px;
+  top: -15px;
+  right: -15px;
+  background: rgba(255, 255, 255, 0.3);
+}
+.decor-two {
+  width: 30px;
+  height: 30px;
+  bottom: -10px;
+  left: -10px;
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.floating-buttons-vertical {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px; /* space between icons */
+  z-index: 1000;
+}
+
+.float-icon {
+  width: 40px;
+  height: 40px;
+  object-fit: contain;
+  border-radius: 50%;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+  transition: transform 0.2s ease-in-out;
+}
+
+
+  
